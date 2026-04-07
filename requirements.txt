@@ -1,0 +1,14 @@
+# UI 界面框架
+streamlit
+
+# 图像处理与矩阵计算
+opencv-python
+numpy
+Pillow
+
+# 数据处理
+pandas
+
+# OCR 引擎与深度学习框架 (核心依赖)
+paddleocr
+paddlepaddle

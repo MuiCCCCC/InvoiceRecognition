@@ -1,0 +1,14 @@
+# 忽略 Python 缓存
+__pycache__/
+*.pyc
+
+# 忽略本地数据库 (保护你的发票隐私！)
+*.db
+invoices.db
+
+# 忽略 IDE 配置
+.vscode/
+.idea/
+
+# 忽略本地测试图片 (如果你有测试文件夹)
+test_images/
